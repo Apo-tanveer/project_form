@@ -1,0 +1,220 @@
+@font-face {
+  font-family: "inter";
+  src:
+    url("fonts/Inter-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "norse";
+  src:
+    url("fonts/norsebold-webfont.woff2") format("woff2"),
+    url("fonts/norsebold-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "inter";
+  background-color: #0e0e0e
+;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+/* ______________________________________________________________________________ */
+
+
+
+#layout{
+    display: flex;
+    min-width: 1100px;
+    height: 100vh;
+
+}
+
+#sidebar{
+    width: 35%;
+    background-image: url(images/leaves.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+   
+    
+    
+}
+#main_content{
+    width: 65%;
+    background-color: #f9fafb;
+    display: flex;
+}
+
+.form_row{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.my_form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+    padding: 30px;
+    padding-top: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px 0.5px rgba(0, 0, 0, 0.2) ;
+    
+    
+}
+#content_box{
+    
+    flex-direction: column;
+    width: 100%;
+    align-self: center;
+}
+
+button{
+    all: unset;
+    background-color: #596D48;
+    color: white;
+    width: 180px;
+    height:35px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 30px;
+    box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.2) ;
+    font-size: small;
+}
+
+button:hover{
+   
+    background-color: #596d48e9;
+}
+
+button+p{
+    margin-left: 30px;
+    font-size: small;
+    
+}
+
+label p{
+    font-size: calc(7px + 0.2em);
+    font-style: bold;
+    color: rgba(0, 0, 0, 0.726);
+}
+
+.my_form h1{
+    font-size: larger;
+    color: rgba(0, 0, 0, 0.895);
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    font-weight: bolder;
+}
+
+strong{
+    all: unset;
+    font-style: italic;
+}
+
+a{
+    all: unset;
+    color: #596D48;
+}
+
+a:hover,
+button:hover{
+    cursor: pointer;;
+}
+button:active{
+    background-color: #526443;
+}
+a{
+    font-weight: bolder;
+}
+
+.logo{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    min-height: 150px;
+    margin-top: 133px;
+    background-color: #0e0e0e59;
+    font-family: "norse";
+    font-size: 80px;
+    
+}
+.credit{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: end;
+  
+    color: white;
+    text-align: center;
+   
+}
+
+#sidebar p{
+    font-size: small;
+    color: rgba(255, 255, 255, 0.807);
+}
+
+input{
+    color: rgba(0, 0, 0, 0.789);
+    height: 25px;
+    border: solid rgba(0, 0, 0, 0.226) 1px;
+    background-color: rgba(0, 0, 0, 0.011);
+    border-radius: 3px;
+    font-size: small;
+    padding-left: 10px;
+
+}
+
+input:focus{
+    
+    border: solid blue;
+    background-color: inherit;
+    box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.1) ;
+
+}
+
+
+
+input:invalid:not(:focus){
+    border-color: red;
+}

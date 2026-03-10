@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="layout">
+        <div id="sidebar">
+            
+                <h1 class="logo">APO</h1>
+                <p class="credit">Photo by Halie West on Unsplash</p>
+            
+        </div>
+
+        <div id="main_content">
+         <div id="content_box">
+            <div class="header">
+                <p>This is a useless paragraph bla bla my name is <br>faln fistan I'm from falan fistan. <br>Sign up <strong>now</strong> to get started</p>
+                <p>I <strong>know</strong> you want to<p>
+            </div>
+
+            <form action="" class="my_form" method="post">
+                
+                    <h1>Lets do this!</h1>
+
+                    <div class="form_row">
+                        <label for="firstName"><p>FIRST NAME</p>
+                            <input type="text" id="firstName" name="first_name" placeholder="Haji" >
+                        </label>
+                        <label for="lastName"><p>LAST NAME</p>
+                            <input type="text" id="lastName" name="last_name" placeholder="Ali">
+                        </label>
+                        
+                    </div>
+
+                    <div class="form_row">
+                        <label for="email" ><p>EMAIL</p>
+                            <input type="email" id="email" name="email" placeholder="hajiali@example.com">
+                        </label>
+
+                        <label for="number"><p>PHONE NUMBER</p>
+                            <input type="tel" id="nubmer" name="ph_number" placeholder="03555856422">
+                        </label>
+                        
+                    </div>
+
+                    <div class="form_row">
+                        <label for="password" ><p>PASSWORD</p>
+                            <input type="password" id="password" name="password" minlength="8" maxlength="32" >
+                        </label>
+                        <label for="confPassword"><p>CONFIRM PASSWORD</p>
+                            <input type="password" id="confPassword" minlength="8" maxlength="32" minrequired>
+                        </label>
+                        
+                    </div>
+                
+            </form>
+
+            <div>
+                <button form="my_form" type="submit">Create Account</button>
+                <p>Already Have and account? <a href="">Log in</a></p>
+            </div>
+         </div>
+        </div>
+    </div>
+</body>
+</html>
